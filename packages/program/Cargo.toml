@@ -1,0 +1,18 @@
+[package]
+name = "silo-firewall"
+version = "0.1.0"
+edition = "2021"
+
+[features]
+default = ["no-entrypoint"]
+no-entrypoint = []
+seeds = ["anchor-lang/seeds"]
+
+[dependencies]
+anchor-lang = { version = "0.32.1", features = ["seeds"] }
+anchor-spl = "0.32.1"
+solana-program = "1.18.28"
+
+[dev-dependencies]
+solana-program-test = "1.18.28"
+solana-sdk = "1.18.28"
